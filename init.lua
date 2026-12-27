@@ -5,7 +5,7 @@ vim.loader.enable() -- Cache compiled Lua for faster startup
 
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
-vim.g.have_nerd_font = false -- Set to true if you have a Nerd Font installed
+vim.g.have_nerd_font = true -- Set to true if you have a Nerd Font installed
 
 -- Core configuration
 require 'config.options' -- vim.o settings and diagnostics
